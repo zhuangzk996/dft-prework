@@ -1,0 +1,5 @@
+lite/
+_site/
+.venv/
+.ipynb_checkpoints/
+__pycache__/
