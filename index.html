@@ -95,7 +95,7 @@ function setCount(n){cells=n;one.setAttribute(&#x27;aria-pressed&#x27;,String(n=
 one.addEventListener(&#x27;click&#x27;,()=&gt;setCount(1));next.addEventListener(&#x27;click&#x27;,()=&gt;setCount(2));yaw.addEventListener(&#x27;input&#x27;,draw);setCount(1);
 })();
 &lt;/script&gt;&lt;/main&gt;&lt;script&gt;(()=&gt;{const send=()=&gt;{const el=document.getElementById(&#x27;activity&#x27;);const h=Math.ceil(el.getBoundingClientRect().height+2*parseFloat(getComputedStyle(document.body).paddingTop));parent.postMessage({type:&#x27;dft-prework-size&#x27;,height:h},&#x27;*&#x27;)};new ResizeObserver(send).observe(document.getElementById(&#x27;activity&#x27;));addEventListener(&#x27;load&#x27;,send);addEventListener(&#x27;message&#x27;,e=&gt;{if(e.source===parent&amp;&amp;e.data===&#x27;dft-measure&#x27;)send()});send()})()&lt;/script&gt;&lt;/body&gt;&lt;/html&gt;"></iframe><figcaption>Li₃OCl 参考构型 · 切换相邻晶胞，观察同一结构的周期重复。</figcaption></figure></div></div>
-<div class="wrap layout"><aside class="side"><h2>预习目录</h2><nav aria-label="章节"><a href="#start">预习路线</a><a href="#cell">从分子到晶胞</a><a href="#orbital">从轨道图到电子密度</a><a href="#energy">怎样读一张能量图</a><a href="#waves">从重复的波形到倒空间</a><a href="#review">课前自检</a></nav><details class="mobiletoc"><summary>预习目录</summary><nav aria-label="移动端章节"><a href="#start">预习路线</a><a href="#cell">从分子到晶胞</a><a href="#orbital">从轨道图到电子密度</a><a href="#energy">怎样读一张能量图</a><a href="#waves">从重复的波形到倒空间</a><a href="#review">课前自检</a></nav></details></aside><main id="article"><section class="chapter" id="start" aria-label="预习路线">
+<div class="wrap layout"><aside class="side"><h2>预习目录</h2><nav aria-label="章节"><a href="#start">预习路线</a><a href="#cell">从分子到晶胞</a><a href="#orbital">从轨道图到电子密度</a><a href="#energy">怎样读一张能量图</a><a href="#waves">从重复的波形到倒空间</a><a href="#resources">参考资料与延伸学习</a></nav><details class="mobiletoc"><summary>预习目录</summary><nav aria-label="移动端章节"><a href="#start">预习路线</a><a href="#cell">从分子到晶胞</a><a href="#orbital">从轨道图到电子密度</a><a href="#energy">怎样读一张能量图</a><a href="#waves">从重复的波形到倒空间</a><a href="#resources">参考资料与延伸学习</a></nav></details></aside><main id="article"><section class="chapter" id="start" aria-label="预习路线">
 <h2>先从你最想弄懂的一幅图读起</h2>
 <p>四节主线约 30–40 分钟，两处选读各约 5 分钟。可以顺读，也可以从一个问题开始。每次操作前先猜结果，再用图检查。想自己改数字时，打开运行版并按 Shift + Enter。</p>
 <ul>
@@ -700,26 +700,25 @@ for m in (1, 2, 4):
 第 2 支，q = 3.142 Å⁻¹，波长 2.0 Å，两处波值 0.000、0.000
 第 4 支，q = 6.283 Å⁻¹，波长 1.0 Å，两处波值 -1.000、-1.000</pre></details>
 </section>
-<section class="chapter" id="review" aria-label="课前自检">
-<h2>带着这三个判断去听课</h2>
-<p>先独立回答，再展开核对。能用一两句话解释自己的判断，就可以进入正式课。</p>
-<details class="answer"><summary>把原子从分数坐标 0.99 移到 1.01，图上回到 0.01。它移动了多少？</summary><div>
-<p>沿这一条晶格矢量的连续位移是 0.02 倍晶格矢量。绘图时折回参考晶胞，使位置显示在另一侧。在长度 4 Å 的正交方向上，这次移动是 0.08 Å。</p>
-</div></details>
-<details class="answer"><summary>电子在当前核构型上已处于基态，核受到的力一定是零吗？</summary><div>
-<p>固定核构型时，基态条件约束电子态。力取决于改变核位置时能量的斜率；原子处在偏离平衡的位置时，这条曲线可以有明显斜率。</p>
-</div></details>
-<details class="answer"><summary>整条轨道乘以 −1，和只把其中一个叠加分量乘以 −1，结果有何不同？</summary><div>
-<p>整体变号保持每一点的模平方。改动一个分量的符号改变了相对相位；当分量在同一位置有重叠时，相加与相消可能互换。</p>
-</div></details>
-<h3>图和数据从哪里来</h3>
-<p>Li₃OCl 晶胞取自本课五原子参考构型的 STRU。轨道、键长势能曲线与一维波形使用各节说明的解析模型。以下开放教材可供继续阅读。</p>
+<section class="chapter" id="resources" aria-label="参考资料与延伸学习">
+<h2>参考资料与延伸学习</h2>
+<h3>课前参考 · 按你想弄懂的图选读</h3>
+<p>下面四节来自 OpenStax 免费英文教材，可以只读与自己问题对应的一节。</p>
 <ul>
-<li><a href="https://openstax.org/books/chemistry-2e/pages/10-6-lattice-structures-in-crystalline-solids">OpenStax《Chemistry 2e》：晶体结构与晶胞</a></li>
-<li><a href="https://openstax.org/books/university-physics-volume-3/pages/7-1-wave-functions">OpenStax《University Physics》：波函数与概率</a></li>
-<li><a href="https://openstax.org/books/university-physics-volume-1/pages/8-4-potential-energy-diagrams-and-stability">OpenStax《University Physics》：势能图与稳定性</a></li>
-<li><a href="https://openstax.org/books/university-physics-volume-1/pages/16-5-interference-of-waves">OpenStax《University Physics》：波的叠加与干涉</a></li>
+<li><strong>晶胞边界的原子怎么数？</strong> 看立方晶胞图，想象八个晶胞在同一个顶点相接，就能理解为什么每个晶胞只分到这个顶点原子的八分之一。<a href="https://openstax.org/books/chemistry-2e/pages/10-6-lattice-structures-in-crystalline-solids">《Chemistry 2e》§10.6　晶体中的晶格结构</a></li>
+<li><strong>轨道有正负，概率怎么读？</strong> 对照图 7.3 中一维实波函数和概率密度的曲线。波函数可以为负；求粒子落在一段区间内的概率，要看概率密度曲线在这段区间下的面积。<a href="https://openstax.org/books/university-physics-volume-3/pages/7-1-wave-functions">《University Physics》卷 3 §7.1　波函数</a></li>
+<li><strong>怎样从能量曲线读出力？</strong> 从图 8.11 的弹簧势能曲线入手。在谷底左右各选一点，分别画出切线。力沿势能减小的方向，据此就能读懂讲义里的键长曲线。<a href="https://openstax.org/books/university-physics-volume-1/pages/8-4-potential-energy-diagrams-and-stability">《University Physics》卷 1 §8.4　势能图与稳定性</a></li>
+<li><strong>两支波为什么有时增强、有时抵消？</strong> 看同相和反相叠加的插图，选定同一个位置，把两支波在那里的振幅相加。这个读图方法也适用于预习中的一维波形。<a href="https://openstax.org/books/university-physics-volume-1/pages/16-5-interference-of-waves">《University Physics》卷 1 §16.5　波的干涉</a></li>
 </ul>
+<h3>课后延伸 · 从一个问题继续</h3>
+<ul>
+<li><strong>从晶胞走到 k 点｜中文本科课件</strong>　已经能在实空间画出晶胞，可以接着读第四讲的倒格子与布里渊区。等学到能带，再读第十二讲，看布洛赫定理怎样描述波函数跨过一个晶胞时的相位变化。<a href="https://faculty.xidian.edu.cn/klin/zh_CN/jxzy/382470/content/2233.htm">西安电子科技大学 · 林珂《固体物理》</a></li>
+<li><strong>从电子密度走到 Kohn–Sham 轨道｜英文理论选读</strong>　先读第 2 节，弄清多电子波函数和电子密度各自依赖哪些坐标。想知道为什么转用密度后还要求轨道，再读第 4 节开头，留意辅助体系的动能如何计算。<a href="https://arxiv.org/abs/cond-mat/0211443">Klaus Capelle · A Bird’s-Eye View of Density-Functional Theory</a></li>
+<li><strong>读懂一次电子自洽迭代｜中文图解</strong>　沿第二节图 1 从输入密度走一圈，找出新密度怎样从占据轨道得到、又怎样进入下一轮。第三节的硅算例可以用来对照晶格、原子位置和 k 点网格写在哪里。<a href="https://mcresearch.github.io/abacus-user-guide/abacus-pw.html">ABACUS 中文教程 · 平面波计算与收敛性测试</a></li>
+<li><strong>自己读一次计算的输入和输出｜英文官方示例</strong>　打开第一个 MgO 静态自洽算例，在 <code>STRU</code> 找结构，在 <code>KPT</code> 找采样网格，在 <code>INPUT</code> 找计算设置，最后到 <code>running_scf.log</code> 里找总能量。<a href="https://abacus.deepmodeling.com/en/stable/quick_start/hands_on.html#running-scf-calculation">ABACUS 官方文档 · Running SCF Calculation</a></li>
+</ul>
+<h3>本页互动图的来源</h3>
+<p>Li₃OCl 晶胞取自课堂五原子参考构型的 <code>STRU</code> 文件。轨道、键长势能曲线和一维波形由各节给出的解析模型绘制。</p>
 </section></main></div>
 <footer class="endnote"><div class="wrap"><div class="credits"><strong>广东芯培森技术有限公司</strong><span>DFT / ABACUS 原理与实践 · 课前学习资料</span></div><a href="#top">回到开头 ↑</a></div></footer>
 <script>
