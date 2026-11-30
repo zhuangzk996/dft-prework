@@ -22,12 +22,3 @@ python -m http.server 8768 --bind 127.0.0.1 --directory _site
 在浏览器中打开[本地课程首页](http://127.0.0.1:8768/)。从这个地址点击“运行 Python”会进入刚构建的本地 JupyterLite。源码包中的 `index.html` 已可直接阅读，构建命令会生成包含 JupyterLite 的完整站点。
 
 课程正文、练习和已保存的图形输出位于 `dft-prework.ipynb`。修改后先在 Jupyter 中运行全部单元格并保存，再运行上述两个构建脚本。`reader-template.html` 控制首页样式和导航。
-
-## 发布到 GitHub Pages
-
-1. 将解压出的文件放在仓库根目录，包括隐藏目录 `.github/workflows/`。
-2. 在仓库 **Settings → Pages → Build and deployment → Source** 选择 **GitHub Actions**。
-3. 推送到 `main` 或 `master`，或在默认分支的 **Actions → Publish DFT prework → Run workflow** 手动运行。
-4. 等待 `deploy` 成功，打开该任务给出的站点地址。工作流会构建并发布 `_site/`，其中首页为 `index.html`，Python 入口为 `lite/lab/index.html?path=dft-prework.ipynb`。
-
-若部署到另一仓库，可在 `reader-template.html` 中更新本地文件模式使用的线上实验室地址，然后重新生成 `index.html`。
